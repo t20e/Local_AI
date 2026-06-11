@@ -1,0 +1,7 @@
+__pycache__
+
+.DS_Store
+
+local_ai.egg-info
+
+.vscode
